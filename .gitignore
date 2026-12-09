@@ -1,0 +1,9 @@
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Sistema
+.DS_Store
+Thumbs.db
